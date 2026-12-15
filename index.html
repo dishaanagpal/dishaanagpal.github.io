@@ -1,0 +1,195 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Disha Nagpal · Portfolio</title>
+<style>
+@font-face{font-family:C;src:url(fonts/display.ttf)}@font-face{font-family:C;src:url(fonts/display-italic.ttf);font-style:italic}@font-face{font-family:M;src:url(fonts/manrope.ttf)}
+*{box-sizing:border-box}body{margin:0;color:#303f26;background:radial-gradient(ellipse at top,#fff2e9,#f9d6cf);min-height:100svh;font:15px M;text-align:center}button,a{font:inherit;color:inherit;cursor:pointer}button{background:none;border:none}header,footer,.bar{display:flex;justify-content:space-between;align-items:center}header,footer{margin:auto 5%;padding:18px 0}header{border-bottom:1px solid #39482b50}b{font:italic 34px C;letter-spacing:-3px}small,footer,.issue{font:10px M;text-transform:uppercase;letter-spacing:2px}h1,h2,h3{font:normal 1em C;letter-spacing:-.065em;margin:0;line-height:1}h1{font-size:clamp(51px,9vw,142px);margin:4vh auto 12px}main{min-height:calc(100svh - 154px)}#rack{display:flex;justify-content:center;align-items:center;margin:clamp(60px,10vh,120px) auto 4vh;padding:0 5%}
+.book{position:relative;flex:none;width:min(18vw,27vh);aspect-ratio:.715;margin:0 -.6vw;padding:0;transform:translateY(var(--y)) rotate(var(--r));transition:transform .42s;animation:appear .8s backwards;animation-delay:var(--d)}
+@keyframes appear{from{opacity:0;transform:translateY(70px)}}
+.cover{position:absolute;inset:0;overflow:hidden;background:var(--c);box-shadow:0 13px 20px #512a2633,0 3px 5px #44261835;container-type:inline-size;display:flex;flex-direction:column;border:1px solid #37281d21}
+.cover:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0003,transparent 2%,#fff3 3%,#0001 4%,transparent 6%);pointer-events:none}
+.issue{display:flex;justify-content:space-between;margin:6% 7% 0;border-bottom:1px solid;padding-bottom:3%;font-size:3.5cqw;letter-spacing:.35cqw}
+.cover strong{font:italic 18cqw/1.17 C;letter-spacing:-.075em;padding:2% 0 4%}
+.cover img{width:100%;object-fit:cover;flex:1;min-height:0}.cover span{font:4cqw M;letter-spacing:.42cqw;padding:5%;text-transform:uppercase}
+@media(hover:hover){.book:hover{transform:translateY(-24px);z-index:7}}.book:focus-visible{z-index:8}
+footer{border-top:1px solid #39482b50}#hint{margin:55px 0 30px;font-size:13px}
+dialog{width:min(930px,94vw);max-height:94svh;border:none;background:#fffaf0;color:inherit;padding:0;overflow:auto;box-shadow:0 18px 50px #22181144}dialog::backdrop{background:#25271db0;backdrop-filter:blur(7px)}.bar{padding:12px;background:#fffaf0;position:sticky;top:0;z-index:2;border-bottom:1px solid #0002}.bar button{padding:8px;font-size:13px}
+article{display:grid;grid-template-columns:1fr 1fr;text-align:left;min-height:55vh}section{padding:9%;display:flex;justify-content:center;flex-direction:column;gap:19px;background:linear-gradient(90deg,#0001,transparent 6%)}.photo{background:var(--c);padding:7%;display:grid;place-items:center}.photo img{width:100%;max-height:60vh;object-fit:contain}h2{font-size:clamp(38px,5vw,70px)}p{line-height:1.65;margin:0}section a{font-size:14px;text-underline-offset:5px}#turn{backface-visibility:hidden;position:absolute;inset:0;z-index:4;pointer-events:none;transform-origin:left}body:has(dialog[open]){overflow:hidden}
+@media(max-width:700px){header,footer{padding:12px 0}small,footer{font-size:8px;letter-spacing:1.4px}#rack{flex-wrap:wrap;margin:35px auto 0;gap:15px 1%;padding:0 2%}.book{width:30%;margin:0;transform:rotate(var(--r))}.book:nth-child(n+4){width:33%}#hint{margin:25px auto}h1{font-size:15vw}article{display:block}.photo{padding:12px}.photo img{max-height:31svh}section{padding:6%;gap:13px}.bar{padding:7px}p{font-size:14px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+body{background:radial-gradient(ellipse at 50% 18%,#fff6ee,#f6dbd5 90%);color:#39231f}
+header{padding:11px 0}header a{font-size:13px;text-decoration:none;border-bottom:1px solid}
+h1{margin:2.8vh auto 7px;font-size:clamp(68px,8vw,128px)}
+h1 i{color:#9e3255}
+.lead{font:italic clamp(21px,2vw,32px) C;letter-spacing:-.035em}
+.intro{max-width:620px;margin:12px auto;font-size:14px;padding:0 20px}
+main{min-height:calc(100svh - 130px)}
+#rack{margin:clamp(34px,5.7vh,75px) auto 0}
+.book{width:min(19vw,26vh);margin:0 -.98vw;aspect-ratio:.73;isolation:isolate}
+.book:nth-child(3){z-index:3}.book:nth-child(2),.book:nth-child(4){z-index:2}
+.book:hover,.book:focus-visible{z-index:8}
+.cover{border-radius:4px 2px 2px 4px;color:var(--ink);background:linear-gradient(115deg,#fff1,transparent 45%,#14050922),var(--c);box-shadow:0 18px 23px -9px #431e1e70,1px 3px 0 #fff6e6,2px 5px 0 var(--c),-3px 4px 9px #250d1044;align-items:center;justify-content:space-between;padding:8% 5% 9% 7%}
+.cover:before{content:'';position:absolute;inset:4% 5% 4% 7%;border:1px solid currentColor;opacity:.6}
+.cover:after{background:linear-gradient(90deg,#0004,#fff3 2%,#0002 4%,transparent 7%),repeating-linear-gradient(0deg,#fff1 0,transparent 1px 3px),repeating-linear-gradient(90deg,#0001 0,transparent 1px 3px)}
+.cover strong{padding:0;letter-spacing:-.045em;font:normal 16cqw/.95 C;min-height:32cqw;display:grid;place-content:center}
+.cover svg{width:58%;height:43%;stroke:currentColor;stroke-width:1.35;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.issue,.cover span{font:5cqw M;letter-spacing:.2em;border:none;margin:0;padding:0}
+#hint{margin:48px auto 20px;font-size:12px}
+dialog{color:#39231f}dialog .bar{background:var(--c);color:var(--ink)}.photo img{max-height:52vh}#turn{display:grid;place-items:center;color:var(--ink);font:italic 8vw C}
+@media(max-width:700px){
+h1{font-size:15vw;margin-top:23px}.intro{font-size:12px;max-width:390px}.lead{font-size:5.1vw}
+#rack{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:30px 27vw 50px;gap:0;margin:0}
+#rack .book{width:46vw;margin:0 -2vw;transform:none;scroll-snap-align:center;flex-shrink:0;transition:transform .3s}
+#rack .book.current{transform:translateY(-8px) scale(1.06);z-index:10}
+#hint{margin:0 0 20px}.photo img{max-height:32svh}.bar button{font-size:11px;padding:9px 4px}.bar small{letter-spacing:.3px}#turn{font-size:12vw}
+}
+.bar+.bar{position:static;padding-block:0}#turn{z-index:9}.book{transition:transform .5s cubic-bezier(.2,.8,.2,1),filter .5s;animation-name:fan}
+@keyframes fan{from{opacity:0;transform:translate(var(--offset),60px) rotate(-10deg) scale(.87)}}
+.book:hover{filter:drop-shadow(0 15px 12px #39141d44)}
+body:has(#reader[open]) .book{filter:blur(3px);opacity:.5}
+#reader{width:min(1160px,97vw);height:min(800px,94dvh);max-width:100%;overflow:hidden;background:#fffaef}
+#reader[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.bar{position:static;padding:12px 24px;z-index:auto}
+.bar button{font-size:15px}.bar small{font-size:13px}
+#spread{overflow:auto;overscroll-behavior:contain;touch-action:pan-y pinch-zoom}
+article{min-height:100%}.photo{padding:5%}.photo img{max-height:61dvh;cursor:zoom-in}
+#controls{padding:17px;display:flex;justify-content:center;align-items:center;gap:18px;border-top:1px solid #40201020}
+#controls button,#zoom button{width:58px;height:58px;border-radius:50%;background:var(--c);color:var(--ink);font:32px Arial;display:grid;place-items:center;box-shadow:0 4px 14px #27130725}
+#controls button:hover{transform:scale(1.06)}
+#dots{display:flex;gap:5px;justify-content:center;margin-bottom:7px}
+#dots i{width:12px;height:4px;border-radius:4px;background:#ded4c7}
+#dots .active{width:30px;background:var(--c)}
+#zoom{background:#211813;width:100vw;height:100dvh;max-width:none;max-height:none}
+#zoom img{width:100%;height:100%;object-fit:contain}
+#zoom button{position:absolute;top:12px;right:12px;background:ivory;color:#39231f}
+#turn{overflow:hidden;transform-origin:left;inset:0;z-index:10}
+#turn .cover{width:min(350px,65vw,52dvh);height:auto;aspect-ratio:.73;position:relative;box-shadow:none}
+#turn:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#16090b33,transparent 13%,#fff1 65%,#0002)}
+@media(min-width:901px){#spread{margin:0 80px}#prev,#next{position:absolute;top:47%}#prev{left:11px}#next{right:11px}}
+@media(max-width:900px){#reader{width:100vw;height:100dvh;max-height:100dvh;margin:0}.bar{padding:10px}.bar small{font-size:10px}.bar button{font-size:13px}#controls{justify-content:space-between;padding:12px 20px max(14px,env(safe-area-inset-bottom))}.photo img{max-height:32dvh}section{gap:12px;padding:6%}#position{letter-spacing:1px;font-size:10px}}
+</style><link rel="stylesheet" href="base.css">
+<header><b>dn.</b><small>Marketing · People &amp; Culture · Psychology</small><a href="assets/Disha_Nagpal_Resume.pdf">Résumé →</a></header>
+<main><h1>Disha <i>Nagpal.</i></h1><div class="lead">Curious about people. Creative about possibilities.</div><p class="intro"><em>What makes someone choose a brand?<br>What makes someone choose to stay with an organisation?</em><span>I’m fascinated by both. Rooted in psychology and driven by curiosity, I bring together human insight, strategic thinking and creativity to shape how organisations attract, engage and retain people, both inside and outside the workplace.</span></p><div id="rack"></div><div id="hint">Choose a cover to explore →</div></main>
+<footer>New Delhi · Toronto<button onclick="entrance()">Replay intro ↻</button></footer>
+<dialog id="reader"><div class="bar"><button id="closeBtn">← Portfolio</button><select id="jump" aria-label="Change chapter"></select><button onclick="document.getElementById('closeBtn').click()" aria-label="Close">✕</button></div><div id="spread"><article></article></div><div id="controls"><button id="prev" aria-label="Previous page">←</button><div aria-live="polite"><div id="dots"></div><small id="position"></small></div><button id="next" aria-label="Next page">→</button></div><div id="turn" aria-hidden="true"></div></dialog><dialog id="zoom"><img id="large"><button aria-label="Close photo">×</button></dialog><script>
+const issues=[
+['About Me','#b3bf98','The personal issue',[
+['portrait.webp',"Hi, I’m <i>Disha.</i>",'I see people beyond demographics, communication beyond words, and creativity beyond aesthetics. With a foundation in psychology and experience in marketing and people engagement, I bring human insight, strategic thinking and creative execution together to deliver meaningful business outcomes.'],
+['grad.webp','York University','Honours Bachelor of Arts in Psychology, 2026<br><br>Concentration & Certificate in Counselling and Mental Health<br>Dean’s Honour Roll']]],
+['My Work','#eba09e','Ideas in action',[
+['gala.webp','From negotiation to <i>execution.</i>','For the Paralegal TownHall-iday Gala, I negotiated nearly 30% off the sponsorship fee and coordinated with authors to bring Captus Press titles to a legal audience.'],
+['display-wide.jpg','At the table','I chose legal textbooks for the display and prepared signage with QR codes so visitors could browse the catalogue and stay in touch.'],
+['page-1.jpg','The <i>Scam.</i>','For Osgoode’s Investor Protection Clinic, I developed an episodic social media concept about how investment scams unfold.','assets/Osgoode_The_Scam_Sample.pdf','View campaign'],
+['yic-feedback.webp','Youth Impact Challenge','I designed social media graphics for the 2026 Summer Innovation Challenge.']]],
+['Highlights','#fff9ec','The highlight reel',[
+['toronto.webp','<i>29.9%</i> saved','I negotiated a lower sponsorship fee for Captus Press at the Paralegal TownHall-iday Gala.'],
+['toronto.webp','18 replies','I reached out to approximately 70 educators about Healing Communities. Around 26% replied and five accessed an electronic review copy.'],
+['yic-feedback.webp','In their words','“She’s also a strong communicator & made some invaluable contributions.”<br><br>Shitangshu Roy · Youth Impact Challenge']]],
+['Creative','#b7c3a2','Capture chronicles',[
+['feathers.webp','Feathers, Light & <i>Guardianship.</i>','My favourite detail is the flecks of light on the wall. They’re easy to miss beside the pink feathers.'],
+['threads.webp','Threads of <i>Intention.</i>','A study of texture, pattern and shadow.'],
+['flour.webp','Flour, Focus & <i>Flow.</i>','A still life in shades of white.']]],
+['Contact','#f0b5ae','Let’s connect',[
+['niagara.webp','Let’s <i>talk.</i>','Whether it’s a professional opportunity, a collaborative project or an exchange of ideas, I’d love to hear from you.','mailto:dishanagpal73@gmail.com','dishanagpal73@gmail.com']]]]
+const $=id=>document.getElementById(id),box=$('reader'),article=document.querySelector('article'),motion=!matchMedia('(prefers-reduced-motion: reduce)').matches
+let index=0,page=0
+const art=[
+'<ellipse cx="50" cy="50" rx="32" ry="43"/><ellipse cx="50" cy="50" rx="29" ry="40"/><path d="M31 79Q57 75 47 60C26 51 35 22 51 24Q67 25 65 41L70 50L64 51Q65 63 56 60Q53 72 68 78M37 49Q21 68 41 65M37 43Q53 41 57 30Q61 40 65 39M58 44l4 1"/>',
+'<path d="M11 29H89V79H11ZM11 32L50 57 89 32M11 79L40 51M89 79L60 51M34 29V21Q34 17 39 17H61Q66 17 66 21V29M39 29V22H61V29"/><circle cx="50" cy="57" r="8"/><path d="M46 57h8"/>',
+'<circle cx="50" cy="50" r="21"/><circle cx="50" cy="50" r="18"/>'+Array.from({length:40},(_,i)=>'<path transform="rotate('+i*9+' 50 50)" d="M50 26V'+(i%2?14:6)+'"/>').join('')+'<path d="M50 36Q51 49 63 50Q51 51 50 64Q49 51 37 50Q49 49 50 36Z"/>',
+'<path d="M10 33H29L36 23H62L69 33H90V79H10ZM10 40H90M17 29h9M74 28h9"/><circle cx="50" cy="57" r="19"/><circle cx="50" cy="57" r="15"/><path d="M40 57Q40 49 49 47M74 48h8"/>',
+'<path d="M8 38L50 9 92 38V83H8ZM8 38L50 66 92 38M8 83L40 60M92 83L60 60M22 47V29H78V47M33 37H67M33 44H60M33 51H53"/>']
+art[1]='<path d="M57 13H18V87H71V63M26 27H49M26 37H44M26 47H38M27 74Q38 58 33 72T46 72M48 67L53 47 64 40 73 49 67 59ZM48 67L60 54M64 40L83 16Q89 10 94 20L73 49M70 33L79 42"/><circle cx="60" cy="54" r="2"/>'
+art[2]=[1,-1].map(d=>'<g transform="translate(50,0) scale('+d+',1)"><path d="M8 90Q-48 65 -19 15"/>'+Array.from({length:7},(_,j)=>'<g transform="rotate('+(j*18-54)+' 1 46)"><path d="M-31 46Q-43 41 -41 29Q-32 34 -31 46ZM-31 46Q-30 34 -21 31Q-21 40 -31 46Z"/></g>').join('')+'</g>').join('')+'<path d="M50 33Q51 46 60 47Q51 48 50 61Q49 48 40 47Q49 46 50 33"/>'
+art[4]+='<circle cx="50" cy="64" r="10" fill="#a2ae8c"/><circle cx="50" cy="64" r="7"/><path d="M47 64h6"/>'
+let direction=1;const order=[0,1,3,2,4],colors=['#aa365c','#414d2c','#d5b273','#851641','#a2ae8c'],names=['About Me','My Work','A Measure of Impact','Creative Corner','Contact']
+const ink=i=>i===2||i===4?'#342315':'#fff0c8'
+order.forEach((i,k)=>{
+let el=document.createElement('button');el.className='book';el.style.cssText='--r:'+((k-2)*2.5)+'deg;--y:'+Math.abs(k-2)*9+'px;--c:'+colors[i]+';--ink:'+ink(i)+';--d:'+k*.09+'s'
+el.innerHTML='<div class="cover"><strong>'+['About Me','My Work','A Measure<br>of Impact','Creative<br>Corner','Contact'][i]+'</strong><svg viewBox="0 0 100 100">'+art[i]+'</svg></div>'
+el.style.setProperty('--offset',(2-k)*70+'%');el.onclick=()=>{direction=1;index=i;page=0;box.showModal();show(el)}
+$('rack').append(el)})
+const rack=$('rack')
+function center(){let books=[...rack.children],mid=innerWidth/2;let near=books.map(b=>Math.abs(b.getBoundingClientRect().left+b.getBoundingClientRect().width/2-mid));books.forEach((b,k)=>b.classList.toggle('current',k===near.indexOf(Math.min(...near))))}
+if(innerWidth<=700){rack.scrollLeft=0;$('hint').textContent='Swipe to explore · Tap a cover to open';center();rack.onscroll=center}
+function show(el,chapter=false){
+let [name,c,label,p]=issues[index], [pic,title,copy,url,link]=p[page]
+c=colors[index];name=names[index];label=name
+box.style.setProperty('--ink',ink(index))
+$('position').textContent='Page '+(page+1)+' of '+p.length
+box.style.setProperty('--c',c)
+jump.value=index
+article.innerHTML=pic?'<div class="photo"><img src="assets/'+pic+'" alt="'+name+'"></div><section><small>0'+(order.indexOf(index)+1)+' · '+label+'</small><h2>'+title+'</h2><p>'+copy+'</p>'+(url?'<a href="'+url+'" target="_blank">'+link+' →</a>':'')+'</section>':''
+let f=$('turn'),spread=$('spread')
+spread.scrollTop=0
+$('dots').innerHTML=p.map((_,j)=>'<i class="'+(j===page?'active':'')+'"></i>').join('')
+$('position').textContent= (page+1)+' / '+p.length+(page===p.length-1?' · '+names[order[(order.indexOf(index)+1)%5]]+' →':'')
+layout()
+if(box.open&&!box.contains(document.activeElement))$('closeBtn').focus({preventScroll:true})
+if(index===4)$('position').textContent='Back to portfolio';updateScrollHint()
+if(!motion)return
+f.getAnimations().forEach(a=>a.cancel());f.replaceChildren()
+const ease='cubic-bezier(.22,.74,.22,1)'
+f.style.background=c
+if(el||chapter){
+f.append(rack.children[order.indexOf(index)].firstChild.cloneNode(true))
+if(el)box.animate([{transform:origin(el),opacity:.7},{transform:'none',opacity:1}],{duration:480,easing:ease})
+else f.firstChild.animate([{transform:'translateX(70%) rotate(12deg)',opacity:0},{transform:'none',opacity:1}],{duration:370,easing:ease})
+}
+f.style.transformOrigin=direction>0?'left':'right'
+f.animate([{transform:'perspective(1800px) rotateY(0deg)',opacity:1},{transform:'perspective(1800px) rotateY('+(-direction*95)+'deg)',opacity:.75}],{duration:el||chapter?680:480,delay:el||chapter?430:0,easing:ease,fill:'both'})
+article.animate([{opacity:.3,transform:'translateX('+(direction*25)+'px)'},{opacity:1,transform:'none'}],{duration:500,delay:el||chapter?450:0,fill:'backwards',easing:ease})
+
+}
+function origin(el){let r=el.getBoundingClientRect();return 'translate('+(r.x+r.width/2-innerWidth/2)+'px,'+(r.y+r.height/2-innerHeight/2)+'px) scale('+(r.width/box.offsetWidth)+','+(r.height/box.offsetHeight)+')'}
+function move(n){if(index===4&&n>0){$("closeBtn").click();return}
+direction=n;page+=n;let change=page<0||page>=issues[index][3].length
+if(change){index=order[(order.indexOf(index)+n+5)%5];page=n>0?0:issues[index][3].length-1}
+show(null,change)
+}
+$('next').onclick=()=>move(1);$('prev').onclick=()=>move(-1)
+// Arrow-key navigation respects nested interactive controls.
+const arrowKeys=new Set(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'])
+const editableTarget=e=>e.target.closest?.('select,input,textarea,[contenteditable="true"],[role="combobox"]')
+box.onkeydown=e=>{
+ if(!arrowKeys.has(e.key)||e.defaultPrevented||e.altKey||e.ctrlKey||e.metaKey||editableTarget(e))return
+ if($('zoom').open)return
+ const horizontal=e.key==='ArrowRight'||e.key==='ArrowLeft'
+ const n=(e.key==='ArrowRight'||e.key==='ArrowDown')?1:-1
+ if(horizontal&&e.target.closest?.('#campaign')){
+  e.preventDefault();if(!e.repeat)slide(n);return
+ }
+ if(!horizontal){
+  const spread=$('spread'),max=Math.max(0,spread.scrollHeight-spread.clientHeight)
+  const remaining=n>0?max-spread.scrollTop:spread.scrollTop
+  e.preventDefault()
+  if(remaining>2){spread.scrollBy({top:n*Math.max(70,Math.min(145,spread.clientHeight*.18)),behavior:'instant'});return}
+  if(!e.repeat)move(n)
+  return
+ }
+ e.preventDefault();if(!e.repeat)move(n)
+}
+document.addEventListener('keydown',e=>{
+ if(box.open&&!box.contains(e.target)){box.onkeydown(e);return}
+ if(box.open||$('zoom').open||$('cinema')||!arrowKeys.has(e.key)||e.defaultPrevented||editableTarget(e)||e.altKey||e.ctrlKey||e.metaKey)return
+ if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return
+ const books=Array.from(rack.children),active=books.indexOf(document.activeElement)
+ if(active<0&&document.activeElement!==document.body&&document.activeElement?.tagName!=='HTML')return
+ e.preventDefault()
+ const target=books[active<0?(e.key==='ArrowRight'?0:books.length-1):(active+(e.key==='ArrowRight'?1:-1)+books.length)%books.length]
+ target.focus({preventScroll:true});target.scrollIntoView({block:'nearest',inline:'center',behavior:motion?'smooth':'instant'})
+})
+let x,y;box.ontouchstart=e=>{x=e.touches[0].clientX;y=e.touches[0].clientY}
+box.ontouchend=e=>{let d=x-e.changedTouches[0].clientX;if(Math.abs(d)>55&&Math.abs(d)>Math.abs(y-e.changedTouches[0].clientY)*1.5)move(Math.sign(d))}
+let last=-1000,total=0
+box.onwheel=e=>{if(e.ctrlKey||Math.abs(e.deltaY)<2)return
+let s=$('spread'),n=Math.sign(e.deltaY),now=performance.now();if(index===2)return
+if(n>0?s.scrollHeight-s.clientHeight-s.scrollTop>2:s.scrollTop>2)return
+e.preventDefault();if(now-last<850)return
+total+=e.deltaY;if(Math.abs(total)>=52){last=now;total=0;move(n)}}
+$('zoom').onclick=()=>$('zoom').close()
+$('closeBtn').onclick=async()=>{
+let b=rack.children[order.indexOf(index)]
+if(rack.scrollWidth>rack.clientWidth)rack.scrollLeft=b.offsetLeft+b.offsetWidth/2-rack.clientWidth/2
+if(motion)await box.animate([{transform:'none'},{transform:origin(b),opacity:0}],{duration:430,easing:'ease-in-out'}).finished
+box.close();b.focus({preventScroll:true})}
+box.oncancel=e=>{e.preventDefault();$('closeBtn').click()}
+</script><script src="base.js"></script></html>
